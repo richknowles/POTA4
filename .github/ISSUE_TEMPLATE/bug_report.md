@@ -1,41 +1,25 @@
 ---
 name: Bug report
-about: Create a bug report
-title: ''
-labels: ''
-assignees: ''
-
+about: Something broke. Tell us what happened.
+title: "[bug] "
+labels: bug
 ---
 
-**Server Info (please complete the following information):**
- - OS: [e.g. Ubuntu 20.04, Debian 10]
- - Browser: [e.g. chrome, safari]
- - RMM Version (as shown in top left of web UI):
+**What happened?**
+A clear description of what went wrong.
 
-**Installation Method:**
-  - [ ] Standard
-  - [ ] Standard with `--insecure` flag at install
-  - [ ] Docker
+**What did you expect?**
+What should have happened instead.
 
-**Agent Info (please complete the following information):**
-- Agent version (as shown in the 'Summary' tab of the agent from web UI):
-- Agent OS: [e.g. Win 10 v2004, Server 2016]
+**Steps to reproduce**
+1.
+2.
+3.
 
-**Describe the bug**
-A clear and concise description of what the bug is.
+**Environment**
+- OS / version:
+- Tool version or commit:
+- Anything unusual about the setup:
 
-**To Reproduce**
-Steps to reproduce the behavior:
-1. Go to '...'
-2. Click on '....'
-3. Scroll down to '....'
-4. See error
-
-**Expected behavior**
-A clear and concise description of what you expected to happen.
-
-**Screenshots**
-If applicable, add screenshots to help explain your problem.
-
-**Additional context**
-Add any other context about the problem here.
+**Output**
+Paste the exact error or log lines if you have them. Screenshots help.
